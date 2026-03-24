@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Analyst currently working in insurance industry. Interested in AI/ML, data, Python.
+
+[LinkedIn](www.linkedin.com/in/ryan-f-280550324)
